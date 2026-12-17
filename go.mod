@@ -7,7 +7,7 @@ require (
 	github.com/hajimehoshi/bitmapfont/v4 v4.2.0
 	github.com/hajimehoshi/ebiten/v2 v2.10.7
 	github.com/sago35/koebiten v0.6.0
-	golang.org/x/image v0.48.0
+	golang.org/x/image v0.49.0
 	tinygo.org/x/drivers v0.37.0
 )
 
@@ -26,8 +26,8 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	tinygo.org/x/tinydraw v0.4.0 // indirect
 	tinygo.org/x/tinyfont v0.6.0 // indirect
 )
